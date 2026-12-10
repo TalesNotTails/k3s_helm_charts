@@ -4,7 +4,7 @@ metadata:
   name: ollama-tailnet
   namespace: open-webui
   annotations:
-    tailscale.com/tailnet-fqdn: "fedora.tail755658.ts.net"
+    tailscale.com/tailnet-fqdn: "bazzite.tail755658.ts.net"
 spec:
   type: ExternalName
   externalName: placeholder
